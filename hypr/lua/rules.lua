@@ -33,10 +33,20 @@ hl.window_rule({
 })
 
 hl.window_rule({
+    name = "osu-to-ws-gaming",
+    match = { class = "osu!" },
+    workspace = "10 silent",
+    fullscreen = 1,
+    content = "game",
+    -- float = false,
+})
+
+hl.window_rule({
     name = "game-prepping",
     match = { class = "steam_app.*" },
     workspace = "10 silent",
     fullscreen = 1,
+    content = "game",
     -- float = false,
 })
 
@@ -52,17 +62,17 @@ hl.window_rule({
     workspace = "10 silent",
 })
 
-hl.window_rule({
-    name = "move-steam1-to-ws-gaming",
-    match = { class = "steam" },
-    workspace = "10 silent",
-})
+-- hl.window_rule({
+--     name = "move-steam1-to-ws-gaming",
+--     match = { class = "steam" },
+--     workspace = "10 silent",
+-- })
 
-hl.window_rule({
-    name = "move-steam2-to-ws-gaming",
-    match = { title = "Steam" },
-    workspace = "10 silent",
-})
+-- hl.window_rule({
+--     name = "move-steam2-to-ws-gaming",
+--     match = { title = "Steam" },
+--     workspace = "10 silent",
+-- })
 
 hl.window_rule({
     name = "suppress-fullscreen-events",
@@ -75,6 +85,13 @@ hl.window_rule({
     match = { title = "Pipewire Volume Control" },
     float = true,
     size = { 768, 768 },
+})
+
+hl.window_rule({
+    name = "float_and_resize-xdg-portal-gtk",
+    match = { class = "xdg-desktop-portal-gtk" },
+    float = true,
+    size = { 1024, 768 },
 })
 
 hl.window_rule({
@@ -138,14 +155,24 @@ hl.window_rule({
     name = "float_and_resize-qalc",
     match = { title = "qalc floating" },
     float = true,
-    size = { 840, 768 },
+    pin = true,
+    size = { 800, 768 },
+})
+
+hl.window_rule({
+    name = "float_and_resize-manual",
+    match = { title = "Dummy manual" },
+    float = true,
+    pin = true,
+    size = { 800, 768 },
 })
 
 hl.window_rule({
     name = "float_and_resize-zellij",
     match = { title = "zellij_floating" },
     float = true,
-    size = { 1680, 1280 },
+    size = { 1680, 1024 },
+    pin = true,
 })
 
 hl.window_rule({
@@ -191,6 +218,12 @@ hl.window_rule({
     border_size = 4,
 })
 
+hl.window_rule({
+    name = "pin-borders",
+    match = { pin = true },
+    border_color = "#50fa7b",
+})
+
 -- hl.window_rule({
 --     name = "group no fade animation",
 --     match = { group = true },
@@ -201,6 +234,7 @@ hl.window_rule({
     name = "wofi-dim",
     match = { class = "wofi" },
     dim_around = true,
+    stay_focused = true,
 })
 
 hl.window_rule({
@@ -215,8 +249,28 @@ hl.window_rule({
     name = "discord to special",
     match = { class = "discord" },
     workspace = "special:magic silent",
-    fullscreen = 1,
     -- float = false,
+})
+
+hl.window_rule({
+    name = "privatize-telegram",
+    match = { class = "org.telegram.desktop" },
+    center = true,
+    no_screen_share = true,
+})
+
+hl.window_rule({
+    name = "privatize-whatsapp",
+    match = { class = "chrome-web.whatsapp.com__-Default" },
+    center = true,
+    no_screen_share = true,
+})
+
+hl.window_rule({
+    name = "privatize-discord",
+    match = { class = "discord" },
+    center = true,
+    no_screen_share = true,
 })
 
 -- }}}
@@ -244,6 +298,7 @@ hl.layer_rule({
     name = "notifications",
     match = { namespace = "notifications" },
     animation = "slide",
+    -- no_screen_share = true,
 })
 
 hl.layer_rule({

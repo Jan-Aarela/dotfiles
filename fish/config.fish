@@ -179,6 +179,8 @@ alias xo="xdg-open"
 alias ltspice="env WINEPREFIX="/home/jan-aarela/.wine_test"  wine /usr/share/ltspice/LTspice.exe"
 # alias joel='icat --place 0x0@-60x20 ~/.config/fish/joel.gif && echo -e "\n\n                                      I am just a fish\n"'
 
+alias jrl="journalctl -f | logalize"
+
 set -x MANPAGER "nvim +Man!"
 # }}}
 
@@ -187,4 +189,11 @@ export EDITOR="nvim"
 export SHELL="/bin/fish"
 export PF_INFO="ascii title kernel uptime pkgs shell palette"
 export XKB_DEFAULT_LAYOUT=fi
+
+# Print joel if ENV exists
+if set -q JOEL
+    set -e JOEL
+    joel
+end
+
 # }}}

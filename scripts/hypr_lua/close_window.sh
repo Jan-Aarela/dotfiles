@@ -7,10 +7,12 @@ ADDRESS2=$(hyprctl activewindow -j | jq '.address')
 if [[ "$ADDRESS2" == "$ADDRESS1" ]]; then
     echo 0 >~/.config/scripts/hypr_lua/close_variable &
     if [[ $FORCE == "force" ]]; then
+        CLASS=$(hyprctl activewindow -j | jq -r '.class')
+        TITLE=$(hyprctl activewindow -j | jq -r '.title')
+
         hyprctl dispatch 'hl.dsp.window.kill()' &
-        WINDOW=$(hyprctl activewindow -j | jq -r '.class')
-        aplay ~/.config/sounds/blade.wav &
-        notify-send "FORCE KILLED -" "$WINDOW" -u critical -t 1000 &
+        paplay ~/.config/sounds/blade.mp3 &
+        notify-send "FORCE KILLED" "$CLASS\n$TITLE" -u critical -t 1500 &
     else
         hyprctl dispatch 'hl.dsp.window.close()' &
     fi

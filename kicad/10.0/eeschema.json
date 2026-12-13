@@ -118,7 +118,7 @@
   "cross_probing": {
     "auto_highlight": true,
     "center_on_items": true,
-    "flash_selection": true,
+    "flash_selection": false,
     "on_selection": true,
     "zoom_to_fit": true
   },
@@ -126,7 +126,7 @@
     "height": 594,
     "keep_annotations": false,
     "lib_tree": {
-      "column_widths": null
+      "column_widths": {}
     },
     "place_as_group": true,
     "place_as_sheet": false,
@@ -192,6 +192,8 @@
   },
   "find_replace": {
     "find_history": [
+      "E2",
+      "U4",
       "q7",
       "g7",
       "Q24",
@@ -199,11 +201,9 @@
       "R14",
       "R16",
       "R15",
-      "R12",
-      "T",
-      "u1"
+      "R12"
     ],
-    "find_string": "q7",
+    "find_string": "E2",
     "match_case": false,
     "match_mode": 0,
     "replace_history": [],
@@ -243,16 +243,12 @@
       "Description"
     ],
     "open_libs": [
-      "Connector",
-      "Converter_ACDC",
-      "Converter_DCDC",
+      "-- Already Placed --",
       "Device",
-      "Driver_FET",
-      "Regulator_Switching",
-      "Relay",
-      "RF_GPS",
-      "Sensor_Motion",
-      "Sensor_Temperature"
+      "Oscillator",
+      "Timer_RTC",
+      "RF",
+      "Interface_USB"
     ]
   },
   "lib_view": {
@@ -531,10 +527,10 @@
   },
   "system": {
     "file_history": [
+      "/home/jan-aarela/git/touch_stuff/trackpad_R2/trackpad_R2.kicad_sch",
       "/home/jan-aarela/git/Salama-64/kicad_selka_rev2/kicad_selka_rev2.kicad_sch",
       "/home/jan-aarela/git/Led-merkki/kicad/possu/possu2.sch",
       "/home/jan-aarela/git/Led-spektri/Kicad/arduino.kicad_sch",
-      "/home/jan-aarela/git/touch_stuff/trackpad_R2/trackpad_R2.kicad_sch",
       "/home/jan-aarela/git/touch_stuff/trackpad_R1/trackpad_R1.kicad_sch",
       "/home/jan-aarela/git/trackpad/hardware/electronics/PCBs/AlphaPavonis/test/Trackpad/Trackpad.kicad_sch",
       "/home/jan-aarela/git/trackpad/hardware/electronics/PCBs/AlphaPavonis/test/Trackpad.kicad_sch",

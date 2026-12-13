@@ -1,0 +1,343 @@
+settings:
+    theme: dracula
+
+themes:
+    dracula:
+        formats:
+            combined-log-format:
+                remote-addr:
+                    fg: "#ffb86c" # Orange
+                ident:
+                    fg: "#6272a4" # Comment / Slate
+                remote-user:
+                    fg: "#8be9fd" # Cyan
+                timestamp:
+                    fg: "#bd93f9" # Purple
+                request:
+                    fg: "#50fa7b" # Green
+                status:
+                    fg: "#6272a4"
+                    1xx:
+                        fg: "#8be9fd"
+                        style: bold
+                    2xx:
+                        fg: "#50fa7b"
+                        style: bold
+                    3xx:
+                        fg: "#8be9fd"
+                        style: bold
+                    4xx:
+                        fg: "#ff5555" # Red
+                        style: bold
+                    5xx:
+                        fg: "#ff79c6" # Pink
+                        style: bold
+                body-bytes-sent:
+                    fg: "#8be9fd"
+                http-referer:
+                    fg: "#ff79c6"
+                http-user-agent:
+                    fg: "#bd93f9"
+
+            traefik-common:
+                remote-addr:
+                    fg: "#ffb86c"
+                ident:
+                    fg: "#6272a4"
+                remote-user:
+                    fg: "#8be9fd"
+                timestamp:
+                    fg: "#bd93f9"
+                request:
+                    fg: "#50fa7b"
+                status:
+                    fg: "#6272a4"
+                    1xx:
+                        fg: "#8be9fd"
+                        style: bold
+                    2xx:
+                        fg: "#50fa7b"
+                        style: bold
+                    3xx:
+                        fg: "#8be9fd"
+                        style: bold
+                    4xx:
+                        fg: "#ff5555"
+                        style: bold
+                    5xx:
+                        fg: "#ff79c6"
+                        style: bold
+                content-length:
+                    fg: "#8be9fd"
+                referer:
+                    fg: "#ff79c6"
+                user-agent:
+                    fg: "#bd93f9"
+                request-count:
+                    fg: "#8be9fd"
+                router-name:
+                    fg: "#8be9fd"
+                server-url:
+                    fg: "#ffb86c"
+                duration:
+                    fg: "#8be9fd"
+
+            ingress-nginx-controller:
+                remote-addr:
+                    fg: "#ffb86c"
+                dash:
+                    fg: "#6272a4"
+                remote-user:
+                    fg: "#8be9fd"
+                time-local:
+                    fg: "#bd93f9"
+                request:
+                    fg: "#50fa7b"
+                status:
+                    fg: "#6272a4"
+                    1xx:
+                        fg: "#8be9fd"
+                        style: bold
+                    2xx:
+                        fg: "#50fa7b"
+                        style: bold
+                    3xx:
+                        fg: "#8be9fd"
+                        style: bold
+                    4xx:
+                        fg: "#ff5555"
+                        style: bold
+                    5xx:
+                        fg: "#ff79c6"
+                        style: bold
+                body-bytes-sent:
+                    fg: "#8be9fd"
+                http-referer:
+                    fg: "#ff79c6"
+                http-user-agent:
+                    fg: "#bd93f9"
+                request-length:
+                    fg: "#8be9fd"
+                request-time:
+                    fg: "#50fa7b"
+                proxy-upstream-name:
+                    fg: "#8be9fd"
+                proxy-alternative-upstream-name:
+                    fg: "#6272a4"
+                upstream-addr:
+                    fg: "#ffb86c"
+                upstream-response-length:
+                    fg: "#bd93f9"
+                upstream-response-time:
+                    fg: "#8be9fd"
+                upstream-status:
+                    fg: "#6272a4"
+                    1xx:
+                        fg: "#8be9fd"
+                        style: bold
+                    2xx:
+                        fg: "#50fa7b"
+                        style: bold
+                    3xx:
+                        fg: "#8be9fd"
+                        style: bold
+                    4xx:
+                        fg: "#ff5555"
+                        style: bold
+                    5xx:
+                        fg: "#ff79c6"
+                        style: bold
+                req-id:
+                    fg: "#6272a4"
+
+            klog:
+                log-level:
+                    info:
+                        fg: "#8be9fd"
+                        style: bold
+                    warning:
+                        fg: "#ffb86c"
+                        style: bold
+                    error:
+                        fg: "#ff5555"
+                        style: bold
+                    fatal:
+                        fg: "#ff79c6"
+                        style: bold
+                time:
+                    fg: "#bd93f9"
+                thread-id:
+                    fg: "#6272a4"
+                filename:
+                    fg: "#8be9fd"
+                line-number:
+                    fg: "#6272a4"
+                bracket:
+                    fg: "#ffb86c"
+                message:
+                    style: "patterns-and-words"
+
+            redis:
+                pid:
+                    fg: "#8be9fd"
+                colon:
+                    fg: "#6272a4"
+                role:
+                    master:
+                        fg: "#ff5555"
+                        style: bold
+                    replica:
+                        fg: "#8be9fd"
+                        style: bold
+                    sentinel:
+                        fg: "#ffb86c"
+                        style: bold
+                    rdb-aof-writing-child:
+                        fg: "#50fa7b"
+                        style: bold
+                date:
+                    fg: "#bd93f9"
+                time:
+                    fg: "#ff79c6"
+                log-level:
+                    warning:
+                        fg: "#ffb86c"
+                        style: bold
+                    notice:
+                        fg: "#8be9fd"
+                        style: bold
+                    info:
+                        fg: "#50fa7b"
+                        style: bold
+                    debug:
+                        fg: "#6272a4"
+                        style: bold
+                message:
+                    style: "patterns-and-words"
+
+            syslog-rfc3164:
+                priority:
+                    fg: "#8be9fd"
+                date:
+                    fg: "#bd93f9"
+                time:
+                    fg: "#ff79c6"
+                hostname:
+                    fg: "#8be9fd"
+                program:
+                    fg: "#50fa7b"
+                pid:
+                    fg: "#ffb86c"
+                colon:
+                    fg: "#6272a4"
+                message:
+                    style: "patterns-and-words"
+
+        patterns:
+            rfc3339:
+                date:
+                    fg: "#bd93f9"
+                t-delimiter:
+                    fg: "#8be9fd"
+                time:
+                    fg: "#ff79c6"
+                offset:
+                    fg: "#8be9fd"
+
+            time:
+                fg: "#ff79c6"
+
+            date-1:
+                fg: "#bd93f9"
+
+            date-2:
+                fg: "#bd93f9"
+
+            date-3:
+                fg: "#bd93f9"
+
+            date-4:
+                fg: "#bd93f9"
+
+            duration:
+                number:
+                    fg: "#8be9fd"
+                unit:
+                    fg: "#bd93f9"
+
+            logfmt-general:
+                key:
+                    fg: "#8be9fd"
+                equal-sign:
+                    fg: "#6272a4"
+                value:
+                    style: patterns-and-words
+
+            logfmt-string:
+                key:
+                    fg: "#8be9fd"
+                equal-sign:
+                    fg: "#6272a4"
+                opening-quotation-mark:
+                    fg: "#8be9fd"
+                value:
+                    style: patterns-and-words
+                closing-quotation-mark:
+                    fg: "#8be9fd"
+
+            ipv4-address:
+                address:
+                    fg: "#8be9fd"
+                mask-or-port:
+                    fg: "#ffb86c"
+
+            ipv6-address:
+                opening-bracket:
+                    fg: "#6272a4"
+                address:
+                    fg: "#8be9fd"
+                closing-bracket:
+                    fg: "#6272a4"
+                port:
+                    fg: "#ffb86c"
+
+            mac-address:
+                fg: "#50fa7b"
+
+            url:
+                scheme:
+                    fg: "#8be9fd"
+                separator:
+                    fg: "#6272a4"
+                userinfo:
+                    fg: "#ffb86c"
+                host:
+                    fg: "#8be9fd"
+                port:
+                    fg: "#ffb86c"
+                path:
+                    fg: "#50fa7b"
+                query:
+                    fg: "#ff79c6"
+                fragment:
+                    fg: "#bd93f9"
+
+            path:
+                fg: "#50fa7b"
+
+            uuid:
+                fg: "#8be9fd"
+
+        words:
+            bad:
+                fg: "#ff5555"
+                style: bold
+            good:
+                fg: "#50fa7b"
+                style: bold
+            info:
+                fg: "#8be9fd"
+                style: bold
+            warning:
+                fg: "#ffb86c"
+                style: bold

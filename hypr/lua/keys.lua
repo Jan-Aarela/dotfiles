@@ -19,41 +19,52 @@ local directions = {
     down = { x = 0, y = 1 },
 }
 
-local function exec(cmd)
+local function exec_bind(cmd)
     return hl.dsp.exec_cmd(cmd)
 end
 
+local function exec_command(cmd)
+    return hl.dispatch(hl.dsp.exec_cmd(cmd))
+end
+
 local function sound()
-    hl.dispatch(hl.dsp.exec_cmd("aplay ~/.config/sounds/interact.wav"))
+    return hl.dispatch(hl.dsp.exec_cmd("paplay ~/.config/sounds/interact.mp3"))
 end
 
 -- }}}
 
 -- Launch apps and such {{{
 
-hl.bind(mainMod .. " + RETURN", exec("kitty"))
-hl.bind(mainMod .. " + SHIFT + RETURN", exec("kitty --title zellij_floating -o confirm_os_window_close=0 -e zellij"))
-hl.bind(mainMod .. " + Q", exec("~/.config/scripts/hypr_lua/close_window.sh"))
-hl.bind(mainMod .. " + SHIFT + Q", exec("~/.config/scripts/hypr_lua/close_window.sh force"))
-hl.bind(mainMod .. " + SHIFT + P", exec("~/.config/scripts/powermenu.sh"))
-hl.bind(mainMod .. " + P", exec("~/.config/scripts/power-profiles.sh"))
-hl.bind(mainMod .. " + D", exec("wofi --show drun -c ~/.config/wofi/default -s ~/.config/wofi/default.css"))
-hl.bind(mainMod .. " + W", exec("chromium"))
-hl.bind(mainMod .. " + SHIFT + W", exec("~/.config/scripts/hypr_lua/gemini.sh"))
+-- hl.bind(mainMod .. " + RETURN", exec_bind("kitty --hold -e fish -c joel"))
+hl.bind(mainMod .. " + RETURN", exec_bind("kitty -o env=JOEL=1"))
+hl.bind(
+    mainMod .. " + SHIFT + RETURN",
+    exec_bind("kitty --title zellij_floating -o confirm_os_window_close=0 -e zellij")
+)
+hl.bind(mainMod .. " + Q", exec_bind("~/.config/scripts/hypr_lua/close_window.sh"))
+hl.bind(mainMod .. " + SHIFT + Q", exec_bind("~/.config/scripts/hypr_lua/close_window.sh force"))
+hl.bind(mainMod .. " + SHIFT + P", exec_bind("~/.config/scripts/powermenu.sh"))
+hl.bind(mainMod .. " + P", exec_bind("~/.config/scripts/power-profiles.sh"))
+hl.bind(
+    mainMod .. " + D",
+    exec_bind("killall wofi || wofi --show drun -c ~/.config/wofi/default -s ~/.config/wofi/default.css")
+)
+hl.bind(mainMod .. " + W", exec_bind("chromium"))
+hl.bind(mainMod .. " + SHIFT + W", exec_bind("~/.config/scripts/hypr_lua/gemini.sh"))
 -- hl.bind(mainMod .. " + S", exec("~/.config/scripts/hypr_lua/window_switch.sh"))
-hl.bind(mainMod .. " + N", exec("iwgtk"))
-hl.bind(mainMod .. " + M", exec("pear-desktop"))
-hl.bind(mainMod .. " + L", exec("~/.config/scripts/hypr_lua/lock.sh"))
-hl.bind(mainMod .. " + E", exec("thunar"))
-hl.bind(mainMod .. " + SHIFT + T", exec("~/.config/scripts/hypr_lua/theme_switcher.sh switch"))
-hl.bind(mainMod .. " + T", exec("~/.config/scripts/wallpaper_switch.sh"))
-hl.bind(mainMod .. " + SHIFT + E", exec("emote"))
-hl.bind(mainMod .. " + C", exec("copyq toggle"))
+hl.bind(mainMod .. " + N", exec_bind("iwgtk"))
+hl.bind(mainMod .. " + M", exec_bind("pear-desktop"))
+hl.bind(mainMod .. " + L", exec_bind("~/.config/scripts/hypr_lua/lock.sh"))
+hl.bind(mainMod .. " + E", exec_bind("thunar"))
+hl.bind(mainMod .. " + SHIFT + T", exec_bind("~/.config/scripts/hypr_lua/theme_switcher.sh switch"))
+hl.bind(mainMod .. " + T", exec_bind("~/.config/scripts/wallpaper_switch.sh"))
+hl.bind(mainMod .. " + SHIFT + E", exec_bind("emote"))
+hl.bind(mainMod .. " + C", exec_bind("copyq toggle"))
 -- hl.bind(mainMod .. " + H", exec("~/.config/scripts/hypr_lua/HDMI.sh"))
 
 hl.bind(
     mainMod .. " + K",
-    exec(
+    exec_bind(
         [[kitty --title='qalc floating' \
         -o font_size=24 \
         -o confirm_os_window_close=0 \
@@ -68,12 +79,12 @@ hl.bind(mainMod .. " + X", hl.dsp.layout("togglesplit"))
 hl.bind(mainMod .. " + F", hl.dsp.window.fullscreen({ mode = "maximized", action = "toggle" }))
 hl.bind(mainMod .. " + SHIFT + F", hl.dsp.window.fullscreen({ mode = "fullscreen", action = "toggle" }))
 hl.bind(mainMod .. " + J", hl.dsp.window.pseudo())
-hl.bind(mainMod .. " + SHIFT + N", exec("~/.config/scripts/notes.sh"))
-hl.bind(mainMod .. " + SPACE", exec("hyprctl switchxkblayout all next"))
-hl.bind(mainMod .. " + SHIFT + BACKSPACE", exec("dunstctl history-pop"))
-hl.bind(mainMod .. " + BACKSPACE", exec("dunstctl close"), { release = true })
-hl.bind(mainMod .. " + BACKSPACE", exec("dunstctl close-all"), { long_press = true })
-hl.bind(mainMod .. " + SHIFT + C", exec("~/.config/scripts/hypr_lua/workspace_tidy.sh"))
+hl.bind(mainMod .. " + SHIFT + N", exec_bind("~/.config/scripts/notes.sh"))
+hl.bind(mainMod .. " + SPACE", exec_bind("hyprctl switchxkblayout all next"))
+hl.bind(mainMod .. " + SHIFT + BACKSPACE", exec_bind("dunstctl history-pop"))
+hl.bind(mainMod .. " + BACKSPACE", exec_bind("dunstctl close"), { release = true })
+hl.bind(mainMod .. " + BACKSPACE", exec_bind("dunstctl close-all"), { long_press = true })
+hl.bind(mainMod .. " + O", exec_bind("~/.config/scripts/hypr_lua/workspace_tidy.sh"))
 
 -- }}}
 
@@ -133,8 +144,11 @@ hl.bind(mainMod .. " + SECTION", hl.dsp.workspace.toggle_special("magic"), { des
 
 hl.bind(mainMod .. " + ESCAPE", function()
     local active_ws = hl.get_active_workspace().id
+    local active_sp = hl.get_active_special_workspace()
 
-    if active_ws == 10 then
+    if active_sp ~= nil then
+        hl.dispatch(hl.dsp.focus({ workspace = 10 }))
+    elseif active_ws == 10 then
         hl.dispatch(hl.dsp.focus({ workspace = "previous" }))
     else
         hl.dispatch(hl.dsp.focus({ workspace = 10 }))
@@ -192,7 +206,7 @@ hl.bind(mainMod .. " + TAB", hl.dsp.group.next())
 hl.bind(mainMod .. " + SHIFT + TAB", hl.dsp.group.prev())
 hl.bind(mainMod .. " + G", hl.dsp.group.toggle())
 
-hl.bind(mainMod .. " + C", hl.dsp.window.center())
+hl.bind(mainMod .. " + SHIFT + C", hl.dsp.window.center())
 
 -- }}}
 
@@ -246,7 +260,7 @@ end)
 hl.bind(mainMod .. " + SHIFT + S", function()
     sound()
     hl.dispatch(hl.dsp.submap("Screenshot"))
-    hl.dispatch(hl.dsp.exec_cmd([[sh -c 'sleep 2 && hyprctl dispatch "hl.dsp.submap(\"reset\")"' &]]))
+    exec_command([[sh -c 'sleep 2 && hyprctl dispatch "hl.dsp.submap(\"reset\")"' &]])
 end)
 
 hl.define_submap("Screenshot", function()
@@ -261,9 +275,9 @@ hl.define_submap("Screenshot", function()
     -- Bindings
     for key, mode in pairs(actions) do
         hl.bind(key, function()
-            hl.dispatch(hl.dsp.exec_cmd("~/.config/scripts/hypr_lua/screenshot.sh " .. mode))
-            sound()
             hl.dispatch(hl.dsp.submap("reset"))
+            exec_command("~/.config/scripts/hypr_lua/screenshot.sh " .. mode)
+            sound()
         end)
     end
 
@@ -271,8 +285,8 @@ hl.define_submap("Screenshot", function()
     hl.bind("catchall", hl.dsp.submap("Screenshot"))
 
     hl.bind("escape", function()
-        sound()
         hl.dispatch(hl.dsp.submap("reset"))
+        sound()
     end)
 end)
 
@@ -283,7 +297,7 @@ end)
 hl.bind(mainMod .. "+ SHIFT + R", function()
     sound()
     hl.dispatch(hl.dsp.submap("Random"))
-    hl.dispatch(hl.dsp.exec_cmd([[sh -c 'sleep 2 && hyprctl dispatch "hl.dsp.submap(\"reset\")"' &]]))
+    exec_command([[sh -c 'sleep 2 && hyprctl dispatch "hl.dsp.submap(\"reset\")"' &]])
 end)
 
 -- Start a submap called "Random".
@@ -293,14 +307,14 @@ hl.define_submap("Random", function()
         hl.dispatch(hl.dsp.submap("reset"))
         sound()
         -- local success = os.execute("hyprpicker -a")
-        hl.exec_cmd("hyprpicker -a -n && aplay ~/.config/sounds/interact.wav")
+        hl.exec_cmd("hyprpicker -a -n && paplay ~/.config/sounds/interact.mp3")
     end)
 
     hl.bind("catchall", hl.dsp.submap("Random"))
 
     hl.bind("escape", function()
-        sound()
         hl.dispatch(hl.dsp.submap("reset"))
+        sound()
     end)
 end)
 
@@ -311,6 +325,26 @@ end)
 hl.gesture({ fingers = 3, direction = "vertical", action = "workspace" })
 hl.bind(mainMod .. " + mouse:272", hl.dsp.window.drag(), { mouse = true })
 hl.bind(mainMod .. " + mouse:273", hl.dsp.window.resize(), { mouse = true })
+
+local zoomLevels = { 1.0, 3.0, 9.0 }
+local zoomIndex = 1
+
+local function zoom(delta)
+    zoomIndex = math.max(1, math.min(#zoomLevels, zoomIndex + delta))
+    hl.config({
+        cursor = {
+            zoom_factor = zoomLevels[zoomIndex],
+        },
+    })
+end
+
+hl.bind(mainMod .. " + mouse_up", function()
+    zoom(1)
+end)
+
+hl.bind(mainMod .. " + mouse_down", function()
+    zoom(-1)
+end)
 
 -- }}}
 
@@ -326,13 +360,13 @@ local repeating_keys = {
 -- Bindings
 for key, cmd in pairs(repeating_keys) do
     hl.bind(key, function()
-        hl.dispatch(hl.dsp.exec_cmd(cmd))
+        exec_command(cmd)
         sound()
     end, { repeating = true })
 end
 
-hl.bind("XF86AudioMute", exec("wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle"))
-hl.bind("XF86AudioMicMute", exec("wpctl set-mute @DEFAULT_AUDIO_SOURCE@ toggle"))
+hl.bind("XF86AudioMute", exec_bind("wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle"))
+hl.bind("XF86AudioMicMute", exec_bind("wpctl set-mute @DEFAULT_AUDIO_SOURCE@ toggle"))
 
 -- }}}
 
@@ -348,7 +382,7 @@ local media_keys = {
 -- Bindings
 for key, cmd in pairs(media_keys) do
     hl.bind(mainMod .. " + " .. key, function()
-        hl.dispatch(hl.dsp.exec_cmd("playerctl -p YoutubeMusic " .. cmd))
+        exec_command("playerctl -p YoutubeMusic " .. cmd)
         sound()
     end)
 end

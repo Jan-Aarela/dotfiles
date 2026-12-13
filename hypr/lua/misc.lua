@@ -18,6 +18,7 @@ hl.config({
         background_color = "rgba(00000000)",
         font_family = "JetBrainsMonoNL Nerd Font Mono",
         session_lock_xray = true,
+        -- vrr = 2,
     },
 
     binds = {

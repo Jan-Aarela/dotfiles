@@ -9,15 +9,39 @@
 -- ============================================================
 
 -- Common Config Sourcing
-require("lua/startup")
-require("lua/keys")
-require("lua/anims")
-require("lua/decor")
-require("lua/rules")
-require("lua/input")
-require("lua/layouts")
-require("lua/misc")
-require("lua/permissions")
+-- require("lua/startup")
+-- require("lua/keys")
+-- require("lua/anims")
+-- require("lua/decor")
+-- require("lua/rules")
+-- require("lua/input")
+-- require("lua/layouts")
+-- require("lua/misc")
+-- require("lua/permissions")
+
+local config_dir = os.getenv("HOME") .. "/.config/hypr/"
+
+local files = {
+    "lua/startup",
+    "lua/keys",
+    "lua/anims",
+    "lua/decor",
+    "lua/rules",
+    "lua/input",
+    "lua/layouts",
+    "lua/misc",
+    "lua/permissions",
+}
+
+for _, module in ipairs(files) do
+    local file_path = config_dir .. module .. ".lua"
+
+    local f = io.open(file_path, "r")
+    if f ~= nil then
+        io.close(f)
+        require(module)
+    end
+end
 
 -- Device Overrides and ENVs
 local function load_host_config()

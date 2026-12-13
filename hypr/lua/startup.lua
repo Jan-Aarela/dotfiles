@@ -10,8 +10,8 @@
 
 hl.on("hyprland.start", function()
     -- Envs and setup
-    hl.exec_cmd("~/.config/scripts/hypr_lua/theme_switcher.sh previous")
     hl.exec_cmd("awww-daemon")
+    hl.exec_cmd("~/.config/scripts/hypr_lua/theme_switcher.sh previous")
     hl.exec_cmd("QT_QPA_PLATFORM=xcb copyq")
     hl.exec_cmd("blueman-applet")
     hl.exec_cmd("hypridle")
@@ -28,4 +28,9 @@ hl.on("hyprland.start", function()
     -- Start apps
     hl.exec_cmd("kitty -e btop", { workspace = "special:magic silent" })
     hl.exec_cmd("Telegram", { workspace = "special:magic silent" })
+
+    hl.exec_cmd(
+        "kitty -o confirm_os_window_close=0 -e fastfetch --logo-type spin --dynamic-interval 50 --hide-cursor --logo-padding-left 4",
+        { workspace = "1 silent", float = true, size = "1000 670" }
+    )
 end)

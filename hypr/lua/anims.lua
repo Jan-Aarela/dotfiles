@@ -33,4 +33,4 @@ hl.animation({ leaf = "workspaces", enabled = true, speed = 1.94, bezier = "ease
 hl.animation({ leaf = "workspacesIn", enabled = true, speed = 1.21, bezier = "easeOutQuint", style = "slidevert" })
 hl.animation({ leaf = "workspacesOut", enabled = true, speed = 1.21, bezier = "easeOutQuint", style = "slidevert" })
 hl.animation({ leaf = "specialWorkspace", enabled = true, speed = 1, bezier = "easeOutQuint", style = "fade" })
-hl.animation({ leaf = "zoomFactor", enabled = true, speed = 7, bezier = "quick" })
+hl.animation({ leaf = "zoomFactor", enabled = true, speed = 1.5, bezier = "quick" })

@@ -315,7 +315,7 @@
     foreground = "#ff5555"
     frame_color = "#ff5555"
     timeout = 120
-    format = "<b>%s </b>%b"
+    # format = "<b>%s </b>%b"
     # Icon for notifications with critical urgency, uncomment to enable
     icon = /usr/share/icons/Arc-X-D/status/16/dialog-warning.png
 

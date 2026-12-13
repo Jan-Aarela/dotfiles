@@ -53,16 +53,21 @@
 
             // "mpris",
             "custom/spacer1",
+            // "custom/controllerbattery",
             "hyprland/submap",
             "hyprland/language",
+            "custom/controllerbattery",
             "custom/spacer2",
             "pulseaudio#input",
             "pulseaudio#output",
             // "cava",
             "custom/headsetbattery",
             "custom/spacer1",
-            "custom/timer",
-            "clock",
+            // "custom/timer",
+            // "clock",
+            "clock#time",
+            "clock#date",
+            "clock#week",
             "custom/weather"
         ],
 
@@ -73,7 +78,7 @@
             "format": "/ {percentage_used}%",
             "unit": "GiB",
             "tooltip-format": "Free {specific_free:0.2f} GiB",
-            "on-click": "qdirstat & aplay ~/.config/sounds/interact.wav",
+            "on-click": "qdirstat & paplay ~/.config/sounds/interact.mp3",
             "states": {
                 "warning": 85,
                 "critical": 95
@@ -86,7 +91,7 @@
             "format": "NVMe {percentage_used}%",
             "unit": "GiB",
             "tooltip-format": "Free {specific_free:0.2f} GiB",
-            "on-click": "qdirstat & aplay ~/.config/sounds/interact.wav",
+            "on-click": "qdirstat & paplay ~/.config/sounds/interact.mp3",
             "states": {
                 "warning": 85,
                 "critical": 95
@@ -99,7 +104,7 @@
         //     "format": "USB {percentage_used}%",
         //     "tooltip": "{}",
         //     "tooltip-format": "USB Free: {free}",
-        //     "on-click": "qdirstat /run/media/jan-aarela/EOS_202608 & aplay ~/.config/sounds/interact.wav",
+        //     "on-click": "qdirstat /run/media/jan-aarela/EOS_202608 & paplay ~/.config/sounds/interact.mp3",
         //     "states": {
         //         "warning": 85,
         //         "critical": 95
@@ -168,6 +173,16 @@
             "exec": "~/.config/hypr/themes/Dracula-Power-uw/headsetbattery.sh"
         },
 
+        "custom/controllerbattery": {
+            "interval": 8,
+            "min-length": 7,
+            "return-type": "json",
+            "tooltip": true,
+            "tooltip-format": "{alt}",
+            "format": "{text}",
+            "exec": "~/.config/hypr/themes/Dracula-Power-uw/controllerbattery.sh"
+        },
+
         "custom/weather": {
             "format": "{}°",
             "tooltip": true,
@@ -181,7 +196,11 @@
 
         "group/traym": {
             "orientation": "horizontal",
-            "drawer": {},
+            "drawer": {
+                "reveal-delay": 500,
+                "transition-duration": 250,
+                "transition-left-to-right": false
+            },
             "modules": ["custom/trayicon", "tray"]
         },
 
@@ -248,7 +267,7 @@
             "exec": "~/.config/hypr/themes/Dracula-Power-uw/bat-pp.sh refresh",
             "exec-on-event": true,
             "format": "{text}%",
-            "on-click": "~/.config/hypr/themes/Dracula-Power-uw/bat-pp.sh toggle & aplay ~/.config/sounds/interact.wav",
+            "on-click": "~/.config/hypr/themes/Dracula-Power-uw/bat-pp.sh toggle & paplay ~/.config/sounds/interact.mp3",
             "tooltip": "true",
             "tooltip-format": "{alt}"
         },
@@ -258,15 +277,15 @@
         //   "exec": "~/.config/hypr/themes/Dracula-Power-uw/bat-pp2.sh refresh",
         //   "exec-on-event": true,
         //   "format": "{text}%",
-        //   "on-click": "~/.config/hypr/themes/Dracula-Power-uw/bat-pp2.sh toggle & aplay ~/.config/sounds/interact.wav",
+        //   "on-click": "~/.config/hypr/themes/Dracula-Power-uw/bat-pp2.sh toggle & paplay ~/.config/sounds/interact.mp3",
         //   "tooltip": "true",
         //   "tooltip-format": "{alt}"
         // },
 
         "clock": {
             "interval": 1,
-            "min-length": 39,
-            "format": " {:%H:%M:%S    %A %d.%m  Week %W}",
+            "min-length": 43,
+            "format": " {:%H:%M:%S      %A %d.%m    Week %W}",
             "tooltip-format": "{calendar}",
             "calendar": {
                 "weeks-pos": "right",
@@ -279,7 +298,40 @@
                     "today": "<span color='#f5e0dc'><b><u>{}</u></b></span>"
                 }
             },
-            "on-click": "chromium --app=https://calendar.google.com & aplay ~/.config/sounds/interact.wav"
+            "on-click": "chromium --app=https://calendar.google.com & paplay ~/.config/sounds/interact.mp3"
+        },
+
+        "clock#time": {
+            "interval": 1,
+            "min-length": 10,
+            "tooltip": false,
+            "format": " {:%H:%M:%S}"
+        },
+
+        "clock#date": {
+            "interval": 1,
+            "min-length": 17,
+            "format": " {:%A %d.%m}",
+            "tooltip-format": "{calendar}",
+            "calendar": {
+                "weeks-pos": "right",
+                "mode": "month",
+                "format": {
+                    "months": "<span color='#cba6f7'><b>{}</b></span>",
+                    "days": "<span color='#cdd6f4'><b>{}</b></span>",
+                    "weeks": "<span color='#94e2d5'> W{}</span>",
+                    "weekdays": "<span color='#f9e2af'><b>{}</b></span>",
+                    "today": "<span color='#f5e0dc'><b><u>{}</u></b></span>"
+                }
+            },
+            "on-click": "chromium --app=https://calendar.google.com & paplay ~/.config/sounds/interact.mp3"
+        },
+
+        "clock#week": {
+            "interval": 1,
+            "min-length": 7,
+            "tooltip": false,
+            "format": "Week {:%W}"
         },
 
         "cpu": {
@@ -297,7 +349,7 @@
             "format-fi": "Vittu",
             "format-ru": "Блять",
             "min-length": 8,
-            "on-click": "hyprctl switchxkblayout current next & aplay ~/.config/sounds/interact.wav",
+            "on-click": "hyprctl switchxkblayout current next & paplay ~/.config/sounds/interact.mp3",
             "tooltip": false,
             "class": "language"
         },
@@ -329,7 +381,7 @@
             "tooltip": "{}",
             "tooltip-format-wifi": "{ifname}\n{essid}\n{signalStrength}% \n{frequency} GHz\n󰇚 {bandwidthDownBits}\n󰕒 {bandwidthUpBits}",
             "tooltip-format-ethernet": "{ifname}\n󰇚 {bandwidthDownBits} \n󰕒 {bandwidthUpBits}",
-            "on-click": "iwgtk& aplay ~/.config/sounds/interact.wav",
+            "on-click": "iwgtk& paplay ~/.config/sounds/interact.mp3",
             "format-icons": ["󰤫", "󰤟", "󰤢", "󰤥", "󰤨"],
             "states": {
                 "normal": 25
@@ -367,6 +419,7 @@
             "rewrite": {
                 "^([^ ]+) (.+)$": "$1: $2"
             },
+
             "max-length": 84,
             "tooltip": false,
             "icon": false,
@@ -376,13 +429,15 @@
         "hyprland/workspaces": {
             // "disable-scroll-wraparound": true,
             "smooth-scrolling-threshold": 4,
-            "enable-bar-scroll": true,
+            "enable-bar-scroll": false,
             "format": "{icon}",
             // "special-visible-only": false,
             "persistent-workspaces": {
                 "DP-1": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
                 "special:magic": "magic"
             },
+
+            "tooltip": false,
 
             "format-icons": {
                 "magic": "",
@@ -416,7 +471,7 @@
                 "default": ["", ""]
             },
             "on-click": "pactl set-sink-mute @DEFAULT_SINK@ toggle",
-            "on-click-right": "pwvucontrol & aplay ~/.config/sounds/interact.wav",
+            "on-click-right": "pwvucontrol & paplay ~/.config/sounds/interact.mp3",
             "on-scroll-down": "sh -c 'vol=$(pactl get-sink-volume @DEFAULT_SINK@ | grep -oP \"\\d+(?=%)\" | head -1); if [ \"$vol\" -lt 100 ]; then pactl set-sink-volume @DEFAULT_SINK@ +2%; else pactl set-sink-volume @DEFAULT_SINK@ 110%; fi'",
             "on-scroll-up": "pactl set-sink-volume @DEFAULT_SINK@ -2%",
             "tooltip": true,
@@ -432,7 +487,7 @@
             "on-scroll-up": "pactl set-source-volume @DEFAULT_SOURCE@ -2%",
             "max-volume": "100",
             "on-click": "pactl set-source-mute @DEFAULT_SOURCE@ toggle",
-            "on-click-right": "pwvucontrol & aplay ~/.config/sounds/interact.wav",
+            "on-click-right": "pwvucontrol & paplay ~/.config/sounds/interact.mp3",
             "tooltip-format": "{source_desc}",
             "scroll-step": 4
         },
@@ -472,11 +527,7 @@
         },
 
         "custom/trayicon": {
-            // "format": " ",
-            // "format": "Zäni",
             "format": "󰣇 ",
-            // "format": " ",
-            // "format": "ᗧ ",
             "tooltip": false,
             "on-click": " bash ~/.config/scripts/pacman.sh",
             "on-scroll-up": "",

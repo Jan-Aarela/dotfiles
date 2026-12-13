@@ -2,7 +2,7 @@
   "3d_viewer": {
     "background_bottom": "rgb(40, 42, 54)",
     "background_top": "rgb(68, 71, 90)",
-    "board": "rgb(0, 0, 0)",
+    "board": "rgba(0, 0, 0, 0.800)",
     "copper": "rgb(160, 160, 160)",
     "silkscreen_bottom": "rgb(245, 245, 245)",
     "silkscreen_top": "rgb(245, 245, 245)",

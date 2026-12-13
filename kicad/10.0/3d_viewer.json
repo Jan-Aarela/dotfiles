@@ -4,7 +4,7 @@
     "custom_toolbars": true
   },
   "aui": {
-    "right_panel_width": 294,
+    "right_panel_width": 190,
     "show_layer_manager": false
   },
   "camera": {
@@ -28,7 +28,7 @@
     "height": -1,
     "keep_annotations": false,
     "lib_tree": {
-      "column_widths": null
+      "column_widths": {}
     },
     "place_as_group": true,
     "place_as_sheet": false,
@@ -228,7 +228,7 @@
     }
   ],
   "lib_tree": {
-    "column_widths": null,
+    "column_widths": {},
     "columns": [],
     "open_libs": []
   },
@@ -258,7 +258,7 @@
     "grid_type": 0,
     "material_mode": 0,
     "opengl_AA_disableOnMove": false,
-    "opengl_AA_mode": 0,
+    "opengl_AA_mode": 2,
     "opengl_copper_thickness": false,
     "opengl_highlight_on_rollover": false,
     "opengl_holes_disableOnMove": false,
@@ -405,7 +405,7 @@
     "show_import_issues": true,
     "units": 1
   },
-  "use_stackup_colors": true,
+  "use_stackup_colors": false,
   "window": {
     "aui_state": null,
     "cursor": {

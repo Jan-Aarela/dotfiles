@@ -6,6 +6,7 @@
 @define-color background1 #282a36;
 @define-color background2 #1E1F29;
 @define-color red #ff5555;
+@define-color comment #6272a4;
 @define-color grey #44475a;
 @define-color green #50fa7b;
 @define-color orange #ffb86c;
@@ -115,6 +116,7 @@
 /* {{{ */
 #cava,
 #waybar.main #custom-headsetbattery,
+#waybar.main #custom-controllerbattery,
 #waybar.main #custom-nvidia_u,
 #waybar.main #custom-nvidia_t,
 #waybar.main #custom-nvidia_v,
@@ -186,6 +188,7 @@
 #waybar.main #custom-battery,
 #waybar.main #language,
 #waybar.main #backlight,
+#waybar.main #custom-controllerbattery,
 #waybar.main #battery {
     color: @green;
     background: @background1;
@@ -198,22 +201,18 @@
     background: @background1;
 }
 
-#waybar.main #clock {
-    border-radius: 0pt 6pt 6pt 0pt;
-}
-
 #waybar.main #window {
     color: @purple;
     box-shadow: none;
     font-style: italic;
-    min-width: 772px;
+    min-width: 733px;
     padding-left: 16px;
 }
 
 #waybar.main #network.info {
     padding-right: 10px;
     padding-left: 10px;
-    color: @grey;
+    color: @comment;
 }
 
 #waybar.main #network.info.wifi.normal,
@@ -276,6 +275,7 @@
 #waybar.main #custom-nvidia_v.critical,
 /* #waybar.main #custom-battery.critical, */
 #waybar.main #custom-headsetbattery.critical,
+#waybar.main #custom-controllerbattery.critical,
 #waybar.main #memory.swap.critical,
 #waybar.main #memory.ram.critical,
 #waybar.main #cpu.critical,
@@ -291,7 +291,7 @@
 #waybar.main #workspaces button.urgent,
 #waybar.main #workspaces button.ws-10.urgent,
 #waybar.main #workspaces button.special.urgent {
-    color: @grey;
+    color: @comment;
     transition: all 0s ease;
     background-image: linear-gradient(
         -63.435deg,
@@ -312,11 +312,13 @@
 /* Main bar warnings */
 /* {{{ */
 #waybar.main #custom-headsetbattery.off,
+#waybar.main #custom-controllerbattery.off,
 #waybar.main #pulseaudio.output.muted,
 #waybar.main #pulseaudio.input.source-muted {
-    color: @grey;
+    color: @comment;
 }
 #waybar.main #custom-headsetbattery.low,
+#waybar.main #custom-controllerbattery.low,
 #waybar.main #custom-battery.warning,
 #waybar.main #custom-battery.critical {
     color: @red;
@@ -364,7 +366,7 @@
 }
 
 #waybar.main #workspaces button {
-    color: @grey;
+    color: @comment;
     background: transparent;
     border: 1.5px solid transparent;
     transition: all 0.25s ease;
@@ -385,7 +387,7 @@
 
 /* Focused workspace */
 #waybar.main #workspaces button.visible {
-    color: @text;
+    color: @comment;
     background-image: linear-gradient(
         -63.435deg,
         transparent 25%,
@@ -397,7 +399,7 @@
 
 /* Focused workspace & monitor */
 #waybar.main #workspaces button.active {
-    color: @background2;
+    color: @background1;
     font-weight: 900;
     background-image: linear-gradient(
         -63.435deg,
@@ -436,27 +438,20 @@
 /*   ); */
 /* } */
 
+#waybar.main #workspaces button.ws-10.empty:hover,
 #waybar.main #workspaces button.ws-10 {
-    transition: all 0s ease;
-    border: 1.5px solid transparent;
     color: @purple;
 }
 
 #waybar.main #workspaces button.ws-10.active {
-    transition: all 0s ease;
-    border: 1.5px solid transparent;
     color: @background2;
 }
 
 #waybar.main #workspaces button.ws-10.empty {
-    transition: all 0s ease;
-    border: 1.5px solid transparent;
-    color: @grey;
+    color: @comment;
 }
 
 #waybar.main #workspaces button.ws-10.empty.visible {
-    transition: all 0s ease;
-    border: 1.5px solid transparent;
     color: @background2;
 }
 
@@ -476,7 +471,7 @@
         transparent 76%
     );
 
-    color: black;
+    color: @background2;
     animation-iteration-count: infinite;
     animation-direction: alternate;
     animation-name: blink-special-workspace;
@@ -568,15 +563,12 @@
     /* background-size: 24px; */
     /* background-position: 2px, 0px; */
     /* background-repeat: no-repeat; */
-    /* background-image: url("/home/jan-aarela/.config/hypr/themes/Dracula-Power/pacman.png"); */
+    /* background-image: url("/home/jan-aarela/.config/fish/joel.gif"); */
 }
 
 #waybar.main #tray {
     background: @background1;
-    /* border: 3px solid @grey; */
-    /* border-radius: 8px; */
-    /* margin-right: -100px; */
-    /* padding-right: 8px; */
+    padding-left: 8px;
 }
 /* }}} */
 

@@ -1,6 +1,6 @@
 #!/bin/bash
 
-DELAY=0.01
+DELAY=0.005
 
 echo ""
 ONEFETCH_OUTPUT=$(onefetch --nerd-fonts)

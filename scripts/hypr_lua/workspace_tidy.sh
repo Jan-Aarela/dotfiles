@@ -24,14 +24,14 @@ for ws in "${active_workspaces[@]}"; do
         if [[ $moved == 0 && $currentws -eq $target ]]; then
             moved=1
             hyprctl dispatch 'hl.dsp.focus({workspace = "'"$ws"'"})'
-            paplay ~/.config/sounds/interact.wav &
+            paplay ~/.config/sounds/interact.mp3 &
             sleep 0.1
 
         fi
 
         hyprctl dispatch 'hl.dsp.workspace.change_id({workspace = "'"$ws"'", id = "'"$target"'"})'
         hyprctl dispatch 'hl.dsp.workspace.rename({workspace = "'"$target"'", name = "'"$target"'"})'
-        paplay ~/.config/sounds/interact.wav &
+        paplay ~/.config/sounds/interact.mp3 &
         sleep 0.1
 
     fi

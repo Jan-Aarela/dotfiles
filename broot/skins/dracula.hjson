@@ -1,0 +1,129 @@
+###############################################################
+# A skin for a terminal with a dark background
+# This skin uses RGB values so won't work for some
+# terminals.
+#
+# Dracula theme equivalent for broot.
+#
+# Doc at https://dystroy.org/broot/skins/
+###############################################################
+
+skin: {
+    input: rgb(248, 248, 242) none
+    selected_line: none rgb(68, 71, 90)
+    default: rgb(248, 248, 242) none
+    tree: rgb(98, 114, 164) none
+    parent: rgb(139, 233, 253) none
+    file: none none
+#
+### PERMISSIONS
+#
+    perm__: rgb(98, 114, 164) none
+    perm_r: rgb(255, 184, 108) none
+    perm_w: rgb(255, 121, 198) none
+    perm_x: rgb(80, 250, 123) none
+    owner: rgb(139, 233, 253) none
+    group: rgb(189, 147, 249) none
+#
+### DATE
+#
+    dates: rgb(189, 147, 249) none
+#
+### DIRECTORY
+#
+    directory: rgb(189, 147, 249) none Bold
+    exe: rgb(80, 250, 123) none
+    link: rgb(241, 250, 140) none
+    pruning: rgb(98, 114, 164) none Italic
+#
+### PREVIEW
+#
+    preview_title: rgb(248, 248, 242) rgb(40, 42, 54)
+    preview: rgb(248, 248, 242) rgb(40, 42, 54)
+    preview_line_number: rgb(98, 114, 164) none
+    preview_separator: rgb(98, 114, 164) none
+#
+### MATCH
+#
+    char_match: rgb(241, 250, 140) rgb(68, 71, 90) Bold Italic
+    content_match: rgb(241, 250, 140) rgb(68, 71, 90) Bold Italic
+    preview_match: rgb(241, 250, 140) rgb(68, 71, 90) Bold Italic
+
+    # children count
+    count: rgb(241, 250, 140) none
+    sparse: rgb(255, 85, 85) none
+    content_extract: rgb(255, 121, 198) none Italic
+#
+### GIT
+#
+    git_branch: rgb(255, 184, 108) none
+    git_insertions: rgb(80, 250, 123) none
+    git_deletions: rgb(255, 85, 85) none
+    git_status_current: rgb(248, 248, 242) none
+    git_status_modified: rgb(241, 250, 140) none
+    git_status_new: rgb(80, 250, 123) none Bold
+    git_status_ignored: rgb(98, 114, 164) none
+    git_status_conflicted: rgb(255, 85, 85) none
+    git_status_other: rgb(255, 121, 198) none
+    staging_area_title: rgb(189, 147, 249) none
+#
+### FLAG
+#
+    flag_label: rgb(255, 121, 198) none
+    flag_value: rgb(255, 121, 198) none Bold
+#
+### STATUS
+#
+    status_normal: none rgb(40, 42, 54)
+    status_italic: rgb(255, 121, 198) rgb(40, 42, 54) Italic
+    status_bold: rgb(255, 184, 108) rgb(40, 42, 54) Bold
+    status_ellipsis: rgb(255, 184, 108) rgb(40, 42, 54) Bold
+    status_error: rgb(248, 248, 242) rgb(255, 85, 85)
+    status_job: rgb(139, 233, 253) rgb(40, 42, 54)
+    status_code: rgb(255, 184, 108) rgb(40, 42, 54) Italic
+    mode_command_mark: rgb(255, 121, 198) rgb(40, 42, 54) Bold
+#
+### HELP
+#
+    help_paragraph: rgb(248, 248, 242) none
+    help_headers: rgb(189, 147, 249) none Bold
+    help_bold: rgb(255, 184, 108) none Bold
+    help_italic: rgb(241, 250, 140) none Italic
+    help_code: rgb(80, 250, 123) rgb(68, 71, 90)
+    help_table_border: rgb(98, 114, 164) none
+#
+### HEX
+#
+    hex_null: rgb(98, 114, 164) none
+    hex_ascii_graphic: rgb(255, 184, 108) none
+    hex_ascii_whitespace: rgb(80, 250, 123) none
+    hex_ascii_other: rgb(139, 233, 253) none
+    hex_non_ascii: rgb(255, 121, 198) none
+
+    file_error: rgb(248, 248, 242) rgb(255, 85, 85)
+#
+### PURPOSE
+#
+    purpose_normal: none none
+    purpose_italic: rgb(255, 121, 198) none Italic
+    purpose_bold: rgb(255, 121, 198) none Bold
+    purpose_ellipsis: none none
+#
+### SCROLLBAR
+#
+    scrollbar_track: rgb(68, 71, 90) none
+    scrollbar_thumb: rgb(189, 147, 249) none
+#
+### GOODTOBAD
+#
+    good_to_bad_0: rgb(80, 250, 123) none
+    good_to_bad_1: rgb(139, 233, 253) none
+    good_to_bad_2: rgb(189, 147, 249) none
+    good_to_bad_3: rgb(255, 121, 198) none
+    good_to_bad_4: rgb(255, 184, 108) none
+    good_to_bad_5: rgb(241, 250, 140) none
+    good_to_bad_6: rgb(255, 184, 108) none
+    good_to_bad_7: rgb(255, 121, 198) none
+    good_to_bad_8: rgb(255, 85, 85) none
+    good_to_bad_9: rgb(255, 85, 85) none
+}

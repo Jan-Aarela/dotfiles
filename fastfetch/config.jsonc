@@ -1,0 +1,171 @@
+{
+    "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/master/doc/json_schema.json",
+    "modules": [
+        "break",
+        {
+            "type": "title",
+            "format": "{#1;34}{#7}  {user-name}@{host-name} "
+        },
+        {
+            "type": "custom",
+            "format": "{#39} │"
+        },
+
+        // System
+        {
+            "type": "custom",
+            "format": "{#39} ├─ {#34}{#1}󰍹 System"
+        },
+        {
+            "type": "os",
+            "key": "{#39} │  ├─ {#36}OS",
+            "outputColor": "39"
+        },
+        {
+            "type": "kernel",
+            "key": "{#39} │  ├─ {#36}Kernel",
+            "outputColor": "39"
+        },
+        {
+            "type": "initsystem",
+            "key": "{#39} │  ├─ {#36}Initsystem",
+            "outputColor": "39"
+        },
+        {
+            "type": "packages",
+            "key": "{#39} │  ├─ {#36}Packages",
+            "outputColor": "39"
+        },
+        {
+            "type": "uptime",
+            "key": "{#39} │  └─ {#36}Uptime",
+            "outputColor": "39"
+        },
+        {
+            "type": "custom",
+            "format": "{#39} │"
+        },
+
+        // Hardware
+        {
+            "type": "custom",
+            "format": "{#39} ├─ {#34}{#1} Hardware"
+        },
+        {
+            "type": "cpu",
+            "key": "{#39} │  ├─ {#36}CPU",
+            "outputColor": "39"
+        },
+        {
+            "type": "gpu",
+            "key": "{#39} │  ├─ {#36}GPU",
+            "outputColor": "39"
+        },
+        {
+            "type": "memory",
+            "key": "{#39} │  ├─ {#36}RAM",
+            "outputColor": "39"
+        },
+        {
+            "type": "swap",
+            "key": "{#39} │  ├─ {#36}Swap",
+            "outputColor": "39"
+        },
+        {
+            "type": "disk",
+            "key": "{#39} │  ├─ {#36}Disk ({mountpoint})",
+            "outputColor": "39"
+        },
+        {
+            "type": "display",
+            "key": "{#39} │  └─ {#36}Display",
+            "outputColor": "39"
+        },
+        {
+            "type": "custom",
+            "format": "{#39} │"
+        },
+
+        // Software
+        {
+            "type": "custom",
+            "format": "{#39} ├─ {#34}{#1}󰀻 Software"
+        },
+        {
+            "type": "shell",
+            "key": "{#39} │  ├─ {#36}Shell",
+            "outputColor": "39"
+        },
+        {
+            "type": "editor",
+            "key": "{#39} │  ├─ {#36}Editor",
+            "outputColor": "39"
+        },
+        {
+            "type": "lm",
+            "key": "{#39} │  ├─ {#36}LM",
+            "outputColor": "39"
+        },
+        {
+            "type": "de",
+            "key": "{#39} │  ├─ {#36}DE",
+            "outputColor": "39"
+        },
+        {
+            "type": "wm",
+            "key": "{#39} │  ├─ {#36}WM",
+            "outputColor": "39"
+        },
+        {
+            "type": "terminal",
+            "key": "{#39} │  ├─ {#36}Terminal",
+            "outputColor": "39"
+        },
+        {
+            "type": "locale",
+            "key": "{#39} │  └─ {#36}Locale",
+            "outputColor": "39"
+        },
+        {
+            "type": "custom",
+            "format": "{#39} │"
+        },
+
+        // Style
+        {
+            "type": "custom",
+            "format": "{#39} └─ {#34}{#1} Style"
+        },
+        {
+            "type": "theme",
+            "key": "{#39}    ├─ {#36}Theme",
+            "outputColor": "39"
+        },
+        {
+            "type": "icons",
+            "key": "{#39}    ├─ {#36}Icons",
+            "outputColor": "39"
+        },
+        {
+            "type": "terminalfont",
+            "key": "{#39}    ├─ {#36}Terminal Font",
+            "outputColor": "39"
+        },
+        {
+            "type": "cursor",
+            "key": "{#39}    └─ {#36}Cursor",
+            "outputColor": "39"
+        },
+        {
+            "type": "wallpaper",
+            "key": "{#39}    └─ {#36}Cursor",
+            "outputColor": "39"
+        },
+
+        // Color
+        {
+            "type": "custom",
+            "format": "\u001b[s\u001b[2A\u001b[40D{#30}██{#90}██{#37}██{#97}██{#31}██{#91}██{#33}██{#93}██{#32}██{#92}██{#36}██{#96}██{#34}██{#94}██{#35}██{#95}██{#}\u001b[u"
+        }
+    ]
+}

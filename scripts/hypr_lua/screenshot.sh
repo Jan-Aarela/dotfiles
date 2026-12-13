@@ -14,7 +14,7 @@ confirmation() {
     COUNT2=$(find ~/Pictures/Screenshots -type f | wc -l)
 
     if [[ $COUNT2 -gt $COUNT1 ]]; then
-        aplay ~/.config/sounds/theme_switch.wav
+        paplay ~/.config/sounds/chirp.mp3
     fi
 }
 

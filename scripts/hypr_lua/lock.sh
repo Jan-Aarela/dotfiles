@@ -13,13 +13,13 @@ kitty -o background=#13141a -o color4=#7d61a4 --title lock_bg -e cmatrix -C blue
 sleep 0.5
 
 notify-send " Locked!" &
-aplay ~/.config/sounds/theme_switch.wav &
+paplay ~/.config/sounds/chirp.mp3 &
 hyprctl dispatch 'hl.dsp.focus({workspace = "lock"})'
 
 hyprlock
 
 hyprctl dispatch 'hl.dsp.focus({workspace = "previous"})'
-aplay ~/.config/sounds/theme_switch.wav
+paplay ~/.config/sounds/chirp.mp3
 notify-send " Welcome back!"
 
 hyprctl dispatch 'hl.dsp.window.kill({window ="title:lock_bg"})'

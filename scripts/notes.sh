@@ -1,5 +1,8 @@
 #!/bin/bash
 
+# Kill previous wofi sessions and quit, else execute script
+killall wofi && exit 0
+
 DIR="$HOME/notes"
 
 # List files and pass to wofi
@@ -10,12 +13,12 @@ COUNT=$(echo "$SELECTED" | wc -l)
 
 # If a selection was made
 if [[ -z "$SELECTED" ]]; then
-  echo "No matches"
+    echo "No matches"
 elif [[ "$SELECTED" == "Add+" ]]; then
-  kitty --title='Dummy manual' -e nvim ~/notes/Add\+
+    kitty --title='Dummy manual' -e nvim ~/notes/Add\+
 elif [[ $COUNT -ge 3 ]]; then
-  echo "Too many matches ($COUNT) / Exit"
+    echo "Too many matches ($COUNT) / Exit"
 else
-  echo "$DIR/$SELECTED"
-  kitty --title='Dummy manual' -e nvim "$DIR/$SELECTED"
+    echo "$DIR/$SELECTED"
+    kitty --title='Dummy manual' -e nvim "$DIR/$SELECTED"
 fi

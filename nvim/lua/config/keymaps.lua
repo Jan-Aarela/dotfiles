@@ -31,10 +31,8 @@ map("n", "<C-u>", "<cmd>UndotreeToggle<cr>", { desc = "Toggle Undotree" })
 map("n", "<Tab>", "<cmd>bnext<CR>", { desc = "Next buffer" })
 map("n", "<S-Tab>", "<cmd>bprevious<CR>", { desc = "Previous buffer" })
 
--- Faster up/down movement
--- map("n", "<C-up>", "8k", { desc = "Move up faster" })
--- map("n", "<C-down>", "8j", { desc = "Move down faster" })
--- }}}
+-- Exit terminal mode
+vim.keymap.set("t", "<Esc><Esc>", "<C-\\><C-n>", { desc = "Exit terminal mode" })
 
 -- Disabled Keybinds {{{
 vim.keymap.del("n", "<leader>L")

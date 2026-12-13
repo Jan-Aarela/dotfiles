@@ -21,12 +21,12 @@ hl.config({
 
         resize_on_border = true,
 
-        allow_tearing = true,
+        allow_tearing = false,
     }, -- }}}
 
     decoration = { -- {{{
         rounding = 0,
-        rounding_power = 0,
+        rounding_power = 1,
 
         -- Change transparency of focused and unfocused windows
         active_opacity = 1.0,
@@ -46,6 +46,10 @@ hl.config({
             size = 3,
             passes = 1,
             vibrancy = 0.1696,
+        },
+
+        wobble = {
+            enabled = false,
         },
     }, -- }}}
 
@@ -79,5 +83,13 @@ hl.config({
 
     animations = {
         enabled = true,
+    },
+
+    binds = {
+        scroll_event_delay = 10,
+    },
+
+    cursor = {
+        zoom_disable_aa = true,
     },
 })

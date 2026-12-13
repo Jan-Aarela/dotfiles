@@ -1,5 +1,8 @@
 #!/bin/bash
 
+# Kill previous wofi sessions and quit, else execute script
+killall wofi && exit 0
+
 # Start wofi with selections
 SELECTED=$(echo -e "󰐥\n󰜉\n󰍃" | wofi -dmenu -i -p "Power Options" -s ~/.config/wofi/icon.css -c ~/.config/wofi/power)
 
@@ -15,18 +18,18 @@ if [[ $SELECTED == "󰐥" || $SELECTED == "󰜉" || $SELECTED == "󰍃" ]]; then
         case "$SELECTED" in
             "󰐥")
                 notify-send "Shutting down!" &
-                # aplay ~/.config/sounds/shutdown.wav && systemctl poweroff
-                paplay ~/.config/sounds/chimes.mp3 && systemctl poweroff
+                paplay ~/.config/sounds/shutdown.mp3
+                systemctl poweroff
                 ;;
             "󰜉")
                 notify-send "Rebooting!" &
-                # aplay ~/.config/sounds/shutdown.wav && systemctl reboot
-                paplay ~/.config/sounds/chimes.mp3 && systemctl reboot
+                paplay ~/.config/sounds/shutdown.mp3
+                systemctl reboot
                 ;;
             "󰍃")
                 notify-send "Logging out!" &
-                # aplay ~/.config/sounds/shutdown.wav && hyprctl dispatch exit
-                paplay ~/.config/sounds/chimes.mp3 && hyprctl dispatch 'hl.dsp.exit()'
+                paplay ~/.config/sounds/shutdown.mp3
+                hyprctl dispatch 'hl.dsp.exit()'
                 ;;
         esac
     fi

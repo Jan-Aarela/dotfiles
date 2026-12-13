@@ -22,7 +22,7 @@
     "design_blocks_panel_float_width": -1,
     "design_blocks_show": false,
     "net_inspector_width": 1685,
-    "properties_panel_width": 300,
+    "properties_panel_width": 240,
     "properties_splitter_proportion": 0.5,
     "right_panel_width": 316,
     "search_panel_dock_direction": 3,
@@ -56,7 +56,7 @@
     "height": 1117,
     "keep_annotations": false,
     "lib_tree": {
-      "column_widths": null
+      "column_widths": {}
     },
     "place_as_group": true,
     "place_as_sheet": false,
@@ -74,7 +74,7 @@
   },
   "editing": {
     "allow_free_pads": false,
-    "arc_edit_mode": 0,
+    "arc_edit_mode": 2,
     "auto_fill_zones": false,
     "ctrl_click_highlight": false,
     "esc_clears_net_highlight": true,
@@ -83,7 +83,7 @@
     "magnetic_graphics": true,
     "magnetic_pads": 1,
     "magnetic_tracks": 1,
-    "pcb_angle_snap_mode": 0,
+    "pcb_angle_snap_mode": 1,
     "pcb_use_45_degree_limit": false,
     "polar_coords": false,
     "rotation_angle": 450,
@@ -133,13 +133,8 @@
     "use_relative_paths": false
   },
   "find_replace": {
-    "find_history": [
-      "R5",
-      "d20",
-      "d12",
-      "j21"
-    ],
-    "find_string": "R5",
+    "find_history": [],
+    "find_string": "",
     "match_case": false,
     "match_mode": 0,
     "replace_history": [],
@@ -147,13 +142,13 @@
     "search_and_replace": false
   },
   "footprint_chooser": {
-    "filter_on_pin_count": false,
-    "height": 1000,
-    "sash_h": 781,
-    "sash_v": 494,
+    "filter_on_pin_count": true,
+    "height": 1381,
+    "sash_h": 2292,
+    "sash_v": 695,
     "sort_mode": 0,
-    "use_fp_filters": true,
-    "width": 1600
+    "use_fp_filters": false,
+    "width": 3432
   },
   "footprint_viewer": {
     "aui_state": null,
@@ -307,8 +302,8 @@
     "perspective": "layout2|",
     "pos_x": 0,
     "pos_y": 0,
-    "size_x": 658,
-    "size_y": 270,
+    "size_x": 592,
+    "size_y": 268,
     "zoom": 1.0,
     "zoom_factors": [
       0.13,
@@ -542,7 +537,7 @@
   },
   "lib_tree": {
     "column_widths": {
-      "Description": 1240,
+      "Description": 1681,
       "Item": 609
     },
     "columns": [
@@ -550,9 +545,8 @@
       "Description"
     ],
     "open_libs": [
-      "Library",
-      "Library_zani",
-      "Resistor_SMD"
+      "-- Recently Used --",
+      "Crystal"
     ]
   },
   "meta": {
@@ -653,8 +647,8 @@
   },
   "system": {
     "file_history": [
-      "/home/jan-aarela/git/Salama-64/kicad_selka_rev2/kicad_selka_rev2.kicad_pcb",
       "/home/jan-aarela/git/touch_stuff/trackpad_R2/trackpad_R2.kicad_pcb",
+      "/home/jan-aarela/git/Salama-64/kicad_selka_rev2/kicad_selka_rev2.kicad_pcb",
       "/home/jan-aarela/Desktop/sisun_ledi/ledmerkki2k26.kicad_pcb",
       "/home/jan-aarela/git/Led-merkki/kicad/possu/possu2.kicad_pcb",
       "/home/jan-aarela/git/trackpad/hardware/electronics/PCBs/AlphaPavonis/test/Trackpad/Trackpad.kicad_pcb",
@@ -666,7 +660,7 @@
     "first_run_shown": false,
     "last_footprint3d_dir": "${KICAD9_3DMODEL_DIR}/LED_THT.3dshapes",
     "last_footprint_lib_dir": "/home/jan-aarela/.local/share/kicad/9.0/footprints",
-    "last_imperial_units": 5,
+    "last_imperial_units": 0,
     "last_metric_units": 1,
     "max_undo_items": 0,
     "show_import_issues": true,
@@ -715,7 +709,7 @@
       "axes_enabled": false,
       "fast_grid_1": 15,
       "fast_grid_2": 16,
-      "last_size": 13,
+      "last_size": 18,
       "line_width": 2.0,
       "min_spacing": 10.0,
       "override_connected": false,
@@ -849,7 +843,7 @@
     },
     "maximized": true,
     "mru_path": "/home/jan-aarela/git/trackpad/hardware/electronics/PCBs/AlphaPavonis/PavonisA",
-    "perspective": "layout2|name=InfoBar;caption=;state=131454;dir=1;layer=1;row=0;pos=0;prop=100000;bestw=20;besth=30;minw=-1;minh=-1;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=-1;floath=-1|name=LoadNoticeInfoBar;caption=;state=131454;dir=1;layer=1;row=1;pos=0;prop=100000;bestw=20;besth=30;minw=-1;minh=-1;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=-1;floath=-1|name=TopMainToolbar;caption=;state=139632;dir=1;layer=6;row=0;pos=0;prop=100000;bestw=1195;besth=42;minw=-1;minh=-1;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=-1;floath=-1|name=TopAuxToolbar;caption=;state=139632;dir=1;layer=5;row=0;pos=0;prop=100000;bestw=1732;besth=42;minw=-1;minh=-1;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=-1;floath=-1|name=MsgPanel;caption=;state=131452;dir=3;layer=6;row=0;pos=0;prop=100000;bestw=400;besth=44;minw=-1;minh=-1;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=-1;floath=-1|name=LeftToolbar;caption=;state=139596;dir=4;layer=3;row=0;pos=0;prop=100000;bestw=34;besth=622;minw=-1;minh=-1;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=-1;floath=-1|name=RightToolbar;caption=;state=139596;dir=2;layer=3;row=0;pos=0;prop=100000;bestw=34;besth=819;minw=-1;minh=-1;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=-1;floath=-1|name=LayersManager;caption=Appearance;state=1532;dir=2;layer=4;row=0;pos=0;prop=100000;bestw=440;besth=-1;minw=200;minh=-1;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=440;floath=960|name=SelectionFilter;caption=Selection Filter;state=1532;dir=2;layer=4;row=0;pos=1;prop=0;bestw=316;besth=-1;minw=316;minh=-1;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=316;floath=190|name=DesignBlocks;caption=Design Blocks;state=2099150;dir=2;layer=5;row=0;pos=0;prop=100000;bestw=300;besth=200;minw=240;minh=60;maxw=-1;maxh=-1;floatx=50;floaty=200;floatw=800;floath=600|name=PropertiesManager;caption=Properties;state=2098684;dir=4;layer=5;row=0;pos=0;prop=100000;bestw=300;besth=200;minw=240;minh=60;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=300;floath=200|name=DrawFrame;caption=;state=1020;dir=5;layer=0;row=0;pos=0;prop=100000;bestw=400;besth=178;minw=-1;minh=-1;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=-1;floath=-1|name=NetInspector;caption=Net Inspector;state=2098686;dir=3;layer=0;row=0;pos=0;prop=100000;bestw=300;besth=200;minw=240;minh=60;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=300;floath=200|name=Search;caption=Search;state=2098686;dir=3;layer=0;row=0;pos=0;prop=100000;bestw=180;besth=100;minw=180;minh=60;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=480;floath=200|dock_size(3,6,0)=44|dock_size(5,0,0)=376|dock_size(1,6,0)=42|dock_size(1,5,0)=42|dock_size(4,3,0)=34|dock_size(2,3,0)=34|dock_size(2,4,0)=316|dock_size(4,5,0)=300|",
+    "perspective": "layout2|name=InfoBar;caption=;state=131454;dir=1;layer=1;row=0;pos=0;prop=100000;bestw=20;besth=30;minw=-1;minh=-1;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=-1;floath=-1|name=LoadNoticeInfoBar;caption=;state=131454;dir=1;layer=1;row=1;pos=0;prop=100000;bestw=20;besth=30;minw=-1;minh=-1;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=-1;floath=-1|name=TopMainToolbar;caption=;state=139632;dir=1;layer=6;row=0;pos=0;prop=100000;bestw=1195;besth=42;minw=-1;minh=-1;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=-1;floath=-1|name=TopAuxToolbar;caption=;state=139632;dir=1;layer=5;row=0;pos=0;prop=100000;bestw=1732;besth=42;minw=-1;minh=-1;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=-1;floath=-1|name=MsgPanel;caption=;state=131452;dir=3;layer=6;row=0;pos=0;prop=100000;bestw=400;besth=44;minw=-1;minh=-1;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=-1;floath=-1|name=LeftToolbar;caption=;state=139596;dir=4;layer=3;row=0;pos=0;prop=100000;bestw=34;besth=622;minw=-1;minh=-1;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=-1;floath=-1|name=RightToolbar;caption=;state=139596;dir=2;layer=3;row=0;pos=0;prop=100000;bestw=34;besth=819;minw=-1;minh=-1;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=-1;floath=-1|name=LayersManager;caption=Appearance;state=1532;dir=2;layer=4;row=0;pos=0;prop=100000;bestw=440;besth=-1;minw=200;minh=-1;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=440;floath=960|name=SelectionFilter;caption=Selection Filter;state=1532;dir=2;layer=4;row=0;pos=1;prop=0;bestw=316;besth=-1;minw=316;minh=164;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=316;floath=190|name=DesignBlocks;caption=Design Blocks;state=2099150;dir=2;layer=5;row=0;pos=0;prop=100000;bestw=300;besth=200;minw=240;minh=60;maxw=-1;maxh=-1;floatx=50;floaty=200;floatw=800;floath=600|name=PropertiesManager;caption=Properties;state=2098684;dir=4;layer=5;row=0;pos=0;prop=100000;bestw=300;besth=200;minw=240;minh=60;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=300;floath=200|name=DrawFrame;caption=;state=1020;dir=5;layer=0;row=0;pos=0;prop=100000;bestw=400;besth=178;minw=-1;minh=-1;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=-1;floath=-1|name=NetInspector;caption=Net Inspector;state=2098686;dir=3;layer=0;row=0;pos=0;prop=100000;bestw=300;besth=200;minw=240;minh=60;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=300;floath=200|name=Search;caption=Search;state=2098686;dir=3;layer=0;row=0;pos=0;prop=100000;bestw=180;besth=100;minw=180;minh=60;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=480;floath=200|dock_size(3,6,0)=44|dock_size(5,0,0)=376|dock_size(1,6,0)=42|dock_size(1,5,0)=42|dock_size(4,3,0)=34|dock_size(2,3,0)=34|dock_size(2,4,0)=316|dock_size(4,5,0)=240|",
     "pos_x": 0,
     "pos_y": 0,
     "size_x": 1696,

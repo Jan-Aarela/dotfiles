@@ -14,7 +14,7 @@ if [[ $MODE == "util" ]]; then
 
 elif [[ $MODE == "temp" ]]; then
 
-    TEMPERATURE=$(nvidia-smi --query-gpu=temperature.gpu --format=csv,noheader,nounits)
+    TEMPERATURE=$(nvidia-smi --query-gpu=temperature.gpu --format=csv,noheader,nounits | awk '{print int($1)}')
 
     if [[ "$TEMPERATURE" -ge "90" ]]; then
         CLASS="critical"

@@ -19,6 +19,8 @@ application/zip=org.gnome.FileRoller.desktop
 application/x-compressed-tar=org.gnome.FileRoller.desktop
 video/webm=mpv.desktop
 video/mpeg=mpv.desktop
+application/x-zerosize=nvim.desktop
+x-scheme-handler/discord-1216669957799018608=discord-1216669957799018608.desktop
 
 [Added Associations]
 x-scheme-handler/mailto=userapp-Thunderbird-ICXR41.desktop;
@@ -30,3 +32,5 @@ application/octet-stream=nvim.desktop;
 application/zip=org.gnome.FileRoller.desktop;
 application/x-compressed-tar=org.gnome.FileRoller.desktop;
 application/x-mswinurl=nvim.desktop;
+application/x-zerosize=nvim.desktop;
+text/plain=nvim.desktop;

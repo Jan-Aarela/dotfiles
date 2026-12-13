@@ -1,5 +1,8 @@
 #!/bin/bash
 
+# Kill previous wofi sessions and quit, else execute script
+killall wofi && exit 0
+
 THEME=$(find "$HOME/Pictures/wallpapers/" -maxdepth 1 -mindepth 1 -type d -exec basename {} \; | sort -f | wofi -dmenu -s ~/.config/wofi/default.css -c ~/.config/wofi/default -p "Wallpaper Themes" -W 300 -H 400 --sort-order=alphabetical)
 
 if [ -z "$THEME" ]; then
@@ -12,5 +15,5 @@ echo "$IMG"
 if [[ -n $IMG ]]; then
     awww img "$IMG" -t wipe --transition-duration 0.5 --transition-fps 90
     notify-send " $(basename "$IMG")" &
-    aplay ~/.config/sounds/theme_switch.wav
+    paplay ~/.config/sounds/chirp.mp3
 fi
