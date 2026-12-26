@@ -33,7 +33,7 @@ function fish_prompt
     set -l last_status $status
 
     echo ""
-    set_color brblack & echo -n " ╭─"
+    set_color brblack & echo -n " ┌─"
     set_color brblack & echo -n "[ "
     set PWD_NEW (string replace --regex "^$HOME" "~" $PWD)
 
@@ -75,7 +75,7 @@ function fish_prompt
     set_color brblack & echo -n " ]"
 
     echo
-    set_color brblack & echo -n " ╰───"
+    set_color brblack & echo -n " └───"
     set_color brblack & echo -n "["
 
     switch $fish_bind_mode
@@ -181,6 +181,8 @@ alias ltspice="env WINEPREFIX="/home/jan-aarela/.wine_test"  wine /usr/share/lts
 
 alias jrl="journalctl -f | logalize"
 
+thefuck --alias | source
+
 set -x MANPAGER "nvim +Man!"
 # }}}
 
@@ -189,6 +191,8 @@ export EDITOR="nvim"
 export SHELL="/bin/fish"
 export PF_INFO="ascii title kernel uptime pkgs shell palette"
 export XKB_DEFAULT_LAYOUT=fi
+
+fish_add_path ~/.local/bin
 
 # Print joel if ENV exists
 if set -q JOEL

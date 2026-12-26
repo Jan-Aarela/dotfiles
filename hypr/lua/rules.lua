@@ -51,6 +51,15 @@ hl.window_rule({
 })
 
 hl.window_rule({
+    name = "gamescope-to-ws10",
+    match = { class = "gamescope" },
+    workspace = "10 silent",
+    fullscreen = 1,
+    content = "game",
+    -- float = false,
+})
+
+hl.window_rule({
     name = "move-game-launcher-to-ws-gaming",
     match = { title = "Launching..." },
     workspace = "10 silent",
@@ -232,7 +241,7 @@ hl.window_rule({
 
 hl.window_rule({
     name = "wofi-dim",
-    match = { class = "wofi" },
+    match = { class = "wofi", namespace = "wofi" },
     dim_around = true,
     stay_focused = true,
 })

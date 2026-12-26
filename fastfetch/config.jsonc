@@ -8,157 +8,158 @@
         },
         {
             "type": "custom",
-            "format": "{#39} │"
+            "format": "{#90} │"
         },
 
         // System
         {
             "type": "custom",
-            "format": "{#39} ├─ {#34}{#1}󰍹 System"
+            "format": "{#90} ├─ {#34}{#1} System"
         },
         {
             "type": "os",
-            "key": "{#39} │  ├─ {#36}OS",
+            "key": "{#90} │  ├─ {#36}OS",
             "outputColor": "39"
         },
         {
             "type": "kernel",
-            "key": "{#39} │  ├─ {#36}Kernel",
+            "key": "{#90} │  ├─ {#36}Kernel",
             "outputColor": "39"
         },
         {
             "type": "initsystem",
-            "key": "{#39} │  ├─ {#36}Initsystem",
+            "key": "{#90} │  ├─ {#36}Initsystem",
             "outputColor": "39"
         },
         {
             "type": "packages",
-            "key": "{#39} │  ├─ {#36}Packages",
+            // "combined": true,
+            "key": "{#90} │  ├─ {#36}Packages",
             "outputColor": "39"
         },
         {
             "type": "uptime",
-            "key": "{#39} │  └─ {#36}Uptime",
+            "key": "{#90} │  └─ {#36}Uptime",
             "outputColor": "39"
         },
         {
             "type": "custom",
-            "format": "{#39} │"
+            "format": "{#90} │"
         },
 
         // Hardware
         {
             "type": "custom",
-            "format": "{#39} ├─ {#34}{#1} Hardware"
+            "format": "{#90} ├─ {#34}{#1} Hardware"
         },
         {
             "type": "cpu",
-            "key": "{#39} │  ├─ {#36}CPU",
+            "key": "{#90} │  ├─ {#36}CPU",
             "outputColor": "39"
         },
         {
             "type": "gpu",
-            "key": "{#39} │  ├─ {#36}GPU",
+            "key": "{#90} │  ├─ {#36}GPU",
             "outputColor": "39"
         },
         {
             "type": "memory",
-            "key": "{#39} │  ├─ {#36}RAM",
+            "key": "{#90} │  ├─ {#36}RAM",
             "outputColor": "39"
         },
         {
             "type": "swap",
-            "key": "{#39} │  ├─ {#36}Swap",
+            "key": "{#90} │  ├─ {#36}Swap",
             "outputColor": "39"
         },
         {
             "type": "disk",
-            "key": "{#39} │  ├─ {#36}Disk ({mountpoint})",
+            "key": "{#90} │  ├─ {#36}Disk ({mountpoint})",
             "outputColor": "39"
         },
         {
             "type": "display",
-            "key": "{#39} │  └─ {#36}Display",
+            "key": "{#90} │  └─ {#36}Display",
             "outputColor": "39"
         },
         {
             "type": "custom",
-            "format": "{#39} │"
+            "format": "{#90} │"
         },
 
         // Software
         {
             "type": "custom",
-            "format": "{#39} ├─ {#34}{#1}󰀻 Software"
+            "format": "{#90} ├─ {#34}{#1}󰀻 Software"
         },
         {
             "type": "shell",
-            "key": "{#39} │  ├─ {#36}Shell",
+            "key": "{#90} │  ├─ {#36}Shell",
             "outputColor": "39"
         },
         {
             "type": "editor",
-            "key": "{#39} │  ├─ {#36}Editor",
+            "key": "{#90} │  ├─ {#36}Editor",
             "outputColor": "39"
         },
         {
             "type": "lm",
-            "key": "{#39} │  ├─ {#36}LM",
+            "key": "{#90} │  ├─ {#36}LM",
             "outputColor": "39"
         },
         {
             "type": "de",
-            "key": "{#39} │  ├─ {#36}DE",
+            "key": "{#90} │  ├─ {#36}DE",
             "outputColor": "39"
         },
         {
             "type": "wm",
-            "key": "{#39} │  ├─ {#36}WM",
+            "key": "{#90} │  ├─ {#36}WM",
             "outputColor": "39"
         },
         {
             "type": "terminal",
-            "key": "{#39} │  ├─ {#36}Terminal",
+            "key": "{#90} │  ├─ {#36}Terminal",
             "outputColor": "39"
         },
         {
             "type": "locale",
-            "key": "{#39} │  └─ {#36}Locale",
+            "key": "{#90} │  └─ {#36}Locale",
             "outputColor": "39"
         },
         {
             "type": "custom",
-            "format": "{#39} │"
+            "format": "{#90} │"
         },
 
         // Style
         {
             "type": "custom",
-            "format": "{#39} └─ {#34}{#1} Style"
+            "format": "{#90} └─ {#34}{#1} Style"
         },
         {
             "type": "theme",
-            "key": "{#39}    ├─ {#36}Theme",
+            "key": "{#90}    ├─ {#36}Theme",
             "outputColor": "39"
         },
         {
             "type": "icons",
-            "key": "{#39}    ├─ {#36}Icons",
+            "key": "{#90}    ├─ {#36}Icons",
             "outputColor": "39"
         },
         {
             "type": "terminalfont",
-            "key": "{#39}    ├─ {#36}Terminal Font",
+            "key": "{#90}    ├─ {#36}Terminal Font",
             "outputColor": "39"
         },
         {
             "type": "cursor",
-            "key": "{#39}    └─ {#36}Cursor",
+            "key": "{#90}    └─ {#36}Cursor",
             "outputColor": "39"
         },
         {
             "type": "wallpaper",
-            "key": "{#39}    └─ {#36}Cursor",
+            "key": "{#90}    └─ {#36}Cursor",
             "outputColor": "39"
         },
 

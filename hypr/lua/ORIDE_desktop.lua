@@ -22,16 +22,6 @@ hl.env("HYPRCURSOR_SIZE", "24")
 -- hl.env("WLR_NO_HARDWARE_CURSORS","1")
 hl.env("QT_QPA_PLATFORMTHEME", "qt5ct")
 
-hl.config({
-    layout = {
-        single_window_aspect_ratio = { 48, 38 },
-    },
-
-    cursor = {
-        no_hardware_cursors = 1,
-    },
-})
-
 hl.monitor({
     output = "DP-1",
     mode = "3440x1440@200",
@@ -82,6 +72,21 @@ hl.config({
 
     animations = {
         enabled = true,
+    },
+
+    layout = {
+        single_window_aspect_ratio = { 48, 38 },
+    },
+
+    cursor = {
+        no_hardware_cursors = 1,
+    },
+
+    general = {
+        gaps_in = 10,
+        gaps_out = 20,
+
+        border_size = 2,
     },
 })
 
